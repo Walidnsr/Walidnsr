@@ -52,16 +52,16 @@ walid:
       <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Walidnsr/Quick-Qcm"><img src="https://raw.githubusercontent.com/Walidnsr/Quick-Qcm/main/.github/readme/banner.svg" alt="Quick QCM"/></a>
-      <b>📝 Quick QCM</b> : création de QCM et correction automatique des copies par vision par ordinateur.<br/>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      <a href="https://github.com/Walidnsr/Online_library"><img src="https://raw.githubusercontent.com/Walidnsr/Online_library/main/.github/readme/banner.svg" alt="Online Library"/></a>
+      <b>📚 Online Library</b> : bibliothèque en ligne full-stack, avec API NestJS et front-end Next.js.<br/>
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Walidnsr/Online_library"><img src="https://raw.githubusercontent.com/Walidnsr/Online_library/main/.github/readme/banner.svg" alt="Online Library"/></a>
-      <b>📚 Online Library</b> : bibliothèque en ligne full-stack, avec API NestJS et front-end Next.js.<br/>
-      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <a href="https://github.com/Walidnsr/Quick-Qcm"><img src="https://raw.githubusercontent.com/Walidnsr/Quick-Qcm/main/.github/readme/banner.svg" alt="Quick QCM"/></a>
+      <b>📝 Quick QCM</b> : création de QCM et correction automatique des copies par vision par ordinateur.<br/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Walidnsr/Projet-de-Tests-Amazon"><img src="https://raw.githubusercontent.com/Walidnsr/Projet-de-Tests-Amazon/main/.github/readme/banner.svg" alt="Tests Amazon"/></a>
