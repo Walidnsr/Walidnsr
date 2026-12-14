@@ -1,87 +1,119 @@
-<!-- ===================== BANNIÈRE ANIMÉE ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:E25A1C&height=180&section=header&text=Walid%20NASSIR%20ELHAK&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Architecte%20Cybers%C3%A9curit%C3%A9%20%7C%20Security%20Engineer&descSize=20&descAlignY=58&descColor=ffffff" />
+  <img src=".github/readme/banner.svg" alt="Walid NASSIR ELHAK" width="100%"/>
 </p>
 
-<!-- ===================== COMPTEUR DE VUES ===================== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Walidnsr&color=0078D4&style=flat&label=Profile+Views" alt="Profile Views" />
-</p>
-
-<!-- ===================== TEXTE ANIMÉ ===================== -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=2000&duration=2500&color=58A6FF&center=true&vCenter=true&width=600&lines=Salut%2C+moi+c'est+Walid+%F0%9F%91%8B;Architecte+Cybers%C3%A9curit%C3%A9;S%C3%A9curiser+les+syst%C3%A8mes%2C+couche+par+couche;S%C3%A9curit%C3%A9+offensive+%26+d%C3%A9fensive" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1800&duration=2600&color=58A6FF&center=true&vCenter=true&width=720&lines=Salut%2C+moi+c'est+Walid+%F0%9F%91%8B;Security+Engineer+%26+D%C3%A9veloppeur+Full-Stack;Des+applis+web+s%C3%A9curis%C3%A9es%2C+de+l'id%C3%A9e+%C3%A0+la+prod;Django+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+NestJS+%C2%B7+Cloud" alt="Typing SVG" />
   </a>
 </p>
 
-Ingénieur passionné par la **cybersécurité**, spécialisé dans la conception d'architectures sécurisées, le test d'intrusion et la défense des systèmes d'information.
-Mon objectif : transformer les vulnérabilités en systèmes résilients. 🛡️
+<p align="center">
+  <a href="https://www.linkedin.com/in/walid-nassir-elhak-0a4870224/"><img src="https://img.shields.io/badge/LinkedIn-Me_contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Walidnsr&color=3b82f6&style=for-the-badge&label=Vues+du+profil" alt="Profile Views"/>
+</p>
 
 ---
 
-### 🛠 Pile technologique
+### 👨‍💻 À propos
 
-**🔴 Sécurité offensive (Red Team)**
+```yaml
+walid:
+  rôle: Security Engineer · Développeur Full-Stack
+  je_construis:
+    - Applications web complètes (front, back, API, base de données)
+    - Plateformes de données et tableaux de bord
+    - Outils de sécurité offensive et défensive
+  ma_valeur: "Une appli utile, sécurisée dès la conception, et prête pour la production"
+  stack: [Python, TypeScript, Django, Next.js, Vue.js, NestJS, Docker, Azure]
+```
 
+---
+
+### 🚀 Projets phares
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Walidnsr/Virtual-office"><img src="https://raw.githubusercontent.com/Walidnsr/Virtual-office/main/.github/readme/banner.svg" alt="Virtual Office"/></a>
+      <b>🖥️ Virtual Office</b> : un système d'exploitation web avec 14 applications intégrées (chatbot IA, bourse, explorateur, agenda…).<br/>
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Cohere_AI-39594D?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Walidnsr/vulnscanner-app"><img src="https://raw.githubusercontent.com/Walidnsr/vulnscanner-app/dev/.github/readme/banner.svg" alt="TEKTON Scanner"/></a>
+      <b>🛡️ TEKTON Scanner</b> : détection automatisée de vulnérabilités web (ports, technologies, XSS, SQLi).<br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Walidnsr/Achmitech-Recruitment-Platform"><img src="https://raw.githubusercontent.com/Walidnsr/Achmitech-Recruitment-Platform/main/.github/readme/banner.svg" alt="Achmitech"/></a>
+      <b>💼 Achmitech Recruit</b> : plateforme de recrutement qui connecte recruteurs et freelances (projet de stage).<br/>
+      <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Walidnsr/Quick-Qcm"><img src="https://raw.githubusercontent.com/Walidnsr/Quick-Qcm/main/.github/readme/banner.svg" alt="Quick QCM"/></a>
+      <b>📝 Quick QCM</b> : création de QCM et correction automatique des copies par vision par ordinateur.<br/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Walidnsr/Online_library"><img src="https://raw.githubusercontent.com/Walidnsr/Online_library/main/.github/readme/banner.svg" alt="Online Library"/></a>
+      <b>📚 Online Library</b> : bibliothèque en ligne full-stack, avec API NestJS et front-end Next.js.<br/>
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Walidnsr/Projet-de-Tests-Amazon"><img src="https://raw.githubusercontent.com/Walidnsr/Projet-de-Tests-Amazon/main/.github/readme/banner.svg" alt="Tests Amazon"/></a>
+      <b>🧪 Tests E2E Amazon</b> : 18 scénarios Playwright en BDD (recherche, compte, panier).<br/>
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/> <img src="https://img.shields.io/badge/Gherkin-23D96C?style=flat-square&logo=cucumber&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Également : <a href="https://github.com/Walidnsr/cybersecurity-playbook"><b>cybersecurity-playbook</b></a> (base de connaissances cyber) ·
+  <a href="https://github.com/Walidnsr/blockchain-from-scratch"><b>blockchain-from-scratch</b></a> (PoW, PoS, smart contracts, NFT)
+</p>
+
+---
+
+### 🛠️ Stack technique
+
+<p align="center"><b>Développement</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,ts,js,nextjs,react,vue,nestjs,php,tailwind,mysql,sqlite&perline=12" />
+</p>
+<p align="center"><b>Cloud, DevOps et sécurité</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,azure,linux,kali,bash,git,github,githubactions&perline=12" />
+</p>
+
+<details>
+<summary><b>🔐 Outils de cybersécurité</b></summary>
+<br/>
+
+**Red Team**&nbsp;
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat&logo=nmap&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 
-**🔵 Sécurité défensive (Blue Team / SOC)**
-
+**Blue Team / SOC**&nbsp;
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-3268FB?style=flat&logo=wazuh&logoColor=white)
 ![Elastic](https://img.shields.io/badge/Elastic_SIEM-005571?style=flat&logo=elastic&logoColor=white)
 ![Suricata](https://img.shields.io/badge/Suricata-D32F2F?style=flat&logo=suricata&logoColor=white)
 
-**💻 Langages et frameworks**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-
-**☁️ Infrastructure et cloud**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+**Infra as Code**&nbsp;
 ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+</details>
 
 ---
 
-### 📂 Principaux projets
-
-| Projet | Description | Stack |
-| --- | --- | --- |
-| [cybersecurity-playbook](https://github.com/Walidnsr/cybersecurity-playbook) | Base de connaissances cyber (coffre-fort Obsidian) classée par outils, techniques et commandes | Obsidian · Markdown |
-| [vulnscanner-app](https://github.com/vulne-app/vulnscanner-app) | Scanner de vulnérabilités web | TypeScript |
-| [blockchain-from-scratch](https://github.com/Walidnsr/blockchain-from-scratch) | Blockchain à partir de zéro — PoW, PoS, contrats intelligents, portefeuilles & NFT | Python |
-| [Projet-de-Tests-Amazon](https://github.com/Walidnsr/Projet-de-Tests-Amazon) | Tests automatisés des fonctionnalités d'Amazon.fr (recherche, comptes, panier) | Playwright · JS |
-| [Quick-Qcm](https://github.com/Walidnsr/Quick-Qcm) | Création et correction automatisée de QCM par traitement d'image | Web · Vision |
-| [Achmitech-Recruitment-Platform](https://github.com/Walidnsr/Achmitech-Recruitment-Platform) | Plateforme de recrutement reliant recruteurs et candidats | Vue |
-| [Virtual-office](https://github.com/Walidnsr/Virtual-office) | Espace de travail / bureau virtuel collaboratif en ligne | Web |
-| [Online_library](https://github.com/Walidnsr/Online_library) | Contribution front-end : composants UI et gestion des utilisateurs | Next.js · TypeScript |
-
-> 🔎 Découvrez mes autres projets sur ma **[page de dépôts GitHub](https://github.com/Walidnsr?tab=repositories)** — pentest, scanning de vulnérabilités, automatisation et plus encore.
-
----
-
-### 🧰 Compétences
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux,python,bash,docker,azure,vue,nextjs,ts,js,git,github&perline=12" />
-</p>
-
----
-
-### 📊 Langues les plus utilisées
+### 📊 Langages les plus utilisés
 
 <p align="center">
   <img src="https://github.com/Walidnsr/Walidnsr/raw/main/top_languages.svg" alt="Top Languages" />
@@ -89,18 +121,12 @@ Mon objectif : transformer les vulnérabilités en systèmes résilients. 🛡�
 
 ---
 
-### 📬 Contactez-moi
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/walid-nassir-elhak-0a4870224/">
-    <img src="https://img.shields.io/badge/LinkedIn-Walid_NASSIR_ELHAK-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Walidnsr">
-    <img src="https://img.shields.io/badge/GitHub-Walidnsr-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <b>Un projet web, data ou sécurité ? Parlons-en 👇</b><br/><br/>
+  <a href="https://www.linkedin.com/in/walid-nassir-elhak-0a4870224/"><img src="https://img.shields.io/badge/LinkedIn-Walid_NASSIR_ELHAK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/Walidnsr?tab=repositories"><img src="https://img.shields.io/badge/Tous_mes_dépôts-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
-<!-- ===================== PIED DE PAGE ANIMÉ ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E25A1C,100:0078D4&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,100:3b82f6&height=110&section=footer" />
 </p>
